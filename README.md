@@ -38,5 +38,6 @@ I contributed code for batching microscopy image channels during feature extract
 
 ## More projects
 
+- [Shared Living](https://github.com/lanfangHai/shared-living-app) — I revised a team-built React app for assigning chores, splitting bills and tracking repayments. Supabase manages sign-in and household roles. [Screenshots and setup](https://github.com/lanfangHai/shared-living-app#readme)
 - [Amazon review analysis](https://github.com/lanfangHai/Group6PRoject) — Our team used R to compare rating distributions, word frequencies and topics across product categories.
 - [Yoga Buddy](https://lanfanghai.github.io/yoga-buddy-mockups/) — Try a staff workflow for registering a customer, checking age-based pricing and confirming a sample pass sale. [Source](https://github.com/lanfangHai/yoga-buddy-mockups)
